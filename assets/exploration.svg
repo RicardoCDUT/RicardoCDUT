@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="204" viewBox="0 0 1000 204" role="img" aria-label="Multi-agent exploration">
+ <rect x="1" y="1" width="998" height="202" rx="14" fill="#0d1117" stroke="#30363d"/>
+ <g font-family="Segoe UI, Arial, sans-serif"><text x="34" y="34" fill="#8b949e" font-size="13" letter-spacing="2">01 / COORDINATED AUTONOMY</text>
+ <text x="34" y="83" fill="#e6edf3" font-size="34" font-weight="600">Multi-agent exploration</text>
+ <text x="35" y="120" fill="#a9b4c0" font-size="20">Exploring unknown environments with a constrained field of view.</text>
+ <text x="35" y="171" fill="#69dbd0" font-size="15" letter-spacing=".5">PYTHON  /  PYTORCH  /  EXPLORATION PLANNING</text>
+ <text x="778" y="34" fill="#8b949e" font-size="12" letter-spacing="1">VIEW REPOSITORY &#8599;</text></g>
+ 
+<g transform="translate(785 61)" stroke="#30363d" fill="none"><path d="M0 10H180M0 50H180M0 90H180M20 0V112M60 0V112M100 0V112M140 0V112"/>
+<path d="M22 86L58 52L96 67L139 25" stroke="#69dbd0" stroke-width="2" stroke-dasharray="4 5"/>
+<path d="M58 52L48 15L92 31Z" fill="#69dbd0" fill-opacity=".09" stroke="#69dbd0" stroke-opacity=".35"/>
+<circle cx="22" cy="86" r="6" fill="#0d1117" stroke="#69dbd0" stroke-width="2"/><circle cx="58" cy="52" r="6" fill="#69dbd0" stroke="none"/><circle cx="96" cy="67" r="6" fill="#0d1117" stroke="#69dbd0" stroke-width="2"/><circle cx="139" cy="25" r="10" stroke="#69dbd0" stroke-width="2"/>
+<circle cx="139" cy="25" r="3" fill="#69dbd0" stroke="none"/></g></svg>

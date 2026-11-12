@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="204" viewBox="0 0 1000 204" role="img" aria-label="Two-legged robotic dog">
+ <rect x="1" y="1" width="998" height="202" rx="14" fill="#0d1117" stroke="#30363d"/>
+ <g font-family="Segoe UI, Arial, sans-serif"><text x="34" y="34" fill="#8b949e" font-size="13" letter-spacing="2">02 / LEARNING TO MOVE</text>
+ <text x="34" y="83" fill="#e6edf3" font-size="34" font-weight="600">Two-legged robotic dog</text>
+ <text x="35" y="120" fill="#a9b4c0" font-size="20">Q-learning and physics simulation across three terrain difficulties.</text>
+ <text x="35" y="171" fill="#69dbd0" font-size="15" letter-spacing=".5">PYTHON  /  PYBOX2D  /  Q-LEARNING</text>
+ <text x="778" y="34" fill="#8b949e" font-size="12" letter-spacing="1">VIEW REPOSITORY &#8599;</text></g>
+ 
+<g transform="translate(790 66)" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 104H40L55 94H92L108 104H177" stroke="#30363d" stroke-width="2"/>
+<rect x="41" y="16" width="86" height="27" rx="8" stroke="#8b949e" stroke-width="2"/><path d="M127 24H145V40H127" stroke="#8b949e" stroke-width="2"/>
+<path d="M57 43L42 69L60 99M111 43L126 70L112 100" stroke="#69dbd0" stroke-width="3"/>
+<circle cx="57" cy="43" r="4" fill="#69dbd0"/><circle cx="111" cy="43" r="4" fill="#69dbd0"/><circle cx="42" cy="69" r="5" fill="#0d1117" stroke="#69dbd0" stroke-width="2"/><circle cx="126" cy="70" r="5" fill="#0d1117" stroke="#69dbd0" stroke-width="2"/>
+<path d="M29 28L18 17M140 10L151 0" stroke="#30363d" stroke-width="2"/></g></svg>

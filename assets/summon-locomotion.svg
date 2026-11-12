@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="222" viewBox="0 0 1000 222" role="img" aria-label="Two-legged robotic dog">
+<rect width="1000" height="222" fill="#090b10"/>
+<path d="M1 1H970L999 30V221H30L1 192Z" fill="none" stroke="#383a49"/>
+<path d="M9 9H965L991 35V213H35L9 187Z" fill="none" stroke="#242632"/>
+<path d="M28 45V24H49M951 198H972V177" stroke="#b54a4e" stroke-width="2" fill="none"/>
+<path d="M752 29Q719 62 750 96T743 180M760 37Q738 86 766 120T754 193" stroke="#1a1c29" stroke-width="18" opacity=".7" fill="none"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="34" y="40" fill="#a0a1b4" font-size="13" letter-spacing="2">FILE 02 / LEARNING LOCOMOTION</text>
+<text x="34" y="91" fill="#e8e4dc" font-size="34" font-weight="600">Two-legged robotic dog</text>
+<text x="35" y="131" fill="#b1afbc" font-size="19">Q-learning in a Box2D world, across three terrain difficulties.</text>
+<text x="35" y="184" fill="#9699c1" font-size="14" letter-spacing="1">PYTHON  /  PYBOX2D  /  Q-LEARNING</text>
+<text x="787" y="40" fill="#a0a1b4" font-size="12" letter-spacing="1">OPEN ARCHIVE &#8599;</text></g>
+<g transform="translate(871 125)"><circle r="64" stroke="#363746" fill="none"/><circle r="59" stroke="#252733" fill="none"/>
+<text text-anchor="middle" dominant-baseline="central" fill="#d6d2cf" font-family="Yu Mincho,SimSun,serif" font-size="70">犬</text>
+<path d="M-69 0H-58M58 0H69M0 -69V-58M0 58V69" stroke="#a4494d" stroke-width="2"/></g>
+</svg>

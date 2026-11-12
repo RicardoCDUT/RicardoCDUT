@@ -1,3 +1,5 @@
+![Ricardo — NTU](assets/github-header.gif)
+
 ## Hi there 👋
 
 <!--

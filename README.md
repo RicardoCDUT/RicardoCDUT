@@ -129,13 +129,23 @@ FLEX compares indoor UAV exploration policies on shared maps and execution condi
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/RicardoCDUT/Multi-agent-exploration-under-constrained-FOV/blob/main/video.mp4"><img src="assets/projects/halo-demo-frame.webp" width="100%" alt="HALO demo footage of a drone flying down an indoor corridor"></a>
+      <a href="https://github.com/RicardoCDUT/Multi-agent-exploration-under-constrained-FOV/blob/main/video.mp4">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/halo-demo-frame.webp">
+          <img src="assets/projects/halo-demo.gif" width="100%" alt="HALO demo of a drone flying through a corridor alongside an updating exploration map">
+        </picture>
+      </a>
       <h3>HALO · Exploration</h3>
       <p>Hierarchical RL for robot teams with limited fields of view.</p>
       <p><a href="https://github.com/RicardoCDUT/Multi-agent-exploration-under-constrained-FOV">Code ↗</a> &nbsp;·&nbsp; <a href="https://github.com/RicardoCDUT/Multi-agent-exploration-under-constrained-FOV/blob/main/video.mp4">Demo ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/RicardoCDUT/Dual_Leg_robotic_dog/blob/main/Training_middle.mp4"><img src="assets/projects/box2d-demo-frame.webp" width="100%" alt="Box2D project demo showing the simulated two-legged robot walking on uneven terrain"></a>
+      <a href="https://github.com/RicardoCDUT/Dual_Leg_robotic_dog/blob/main/Training_middle.mp4">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/box2d-demo-frame.webp">
+          <img src="assets/projects/box2d-demo.gif" width="100%" alt="Box2D demo of the simulated two-legged robot taking repeated steps on uneven terrain">
+        </picture>
+      </a>
       <h3>Two-legged robotic dog</h3>
       <p>Q-learning for walking over uneven terrain in Box2D.</p>
       <p><a href="https://github.com/RicardoCDUT/Dual_Leg_robotic_dog">Code ↗</a> &nbsp;·&nbsp; <a href="https://github.com/RicardoCDUT/Dual_Leg_robotic_dog/blob/main/Training_middle.mp4">Demo ↗</a></p>

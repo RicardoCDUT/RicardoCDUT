@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mahoraga-wheel-banner-still.webp">
-  <img src="assets/mahoraga-wheel-banner.gif" alt="Mahoraga’s wheel rotating above a city skyline" width="100%">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/mahoraga-wheel-banner-still.webp">
+    <img src="assets/mahoraga-wheel-banner.gif" alt="Mahoraga’s wheel rotating above a city skyline" width="72%">
+  </picture>
+</p>
 
 <h1 align="center">Zhuoran Qiao (Ricardo)</h1>
 

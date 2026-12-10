@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="52" viewBox="0 0 480 52">
+  <title>Zhuoran Qiao (Ricardo)</title>
+  <style>
+    .teal { stop-color: #096a62; }
+    .blue { stop-color: #2456ab; }
+    .purple { stop-color: #783da2; }
+    .rose { stop-color: #a43d73; }
+
+    @media (prefers-color-scheme: dark) {
+      .teal { stop-color: #77dec9; }
+      .blue { stop-color: #8dbdff; }
+      .purple { stop-color: #d2a4fa; }
+      .rose { stop-color: #f3a8c8; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="name-gradient" gradientUnits="userSpaceOnUse" x1="-170" y1="0" x2="350" y2="0"
+                    spreadMethod="reflect">
+      <stop class="teal" offset="0"/>
+      <stop class="blue" offset="29%"/>
+      <stop class="purple" offset="57%"/>
+      <stop class="rose" offset="80%"/>
+      <stop class="blue" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <text x="240" y="37" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="750"
+        font-size="36" fill="url(#name-gradient)">Zhuoran Qiao (Ricardo)</text>
+</svg>

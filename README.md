@@ -5,7 +5,12 @@
   </picture>
 </p>
 
-<h1 align="center">Zhuoran Qiao (Ricardo)</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-name-still.svg">
+    <img src="assets/profile-name.svg" alt="Zhuoran Qiao (Ricardo)" width="460">
+  </picture>
+</h1>
 
 <p align="center">
   <img src="assets/research-heading.svg" alt="Robotics × Multi-Agent Exploration" width="430">

@@ -21,13 +21,66 @@
 
 ## Selected publications
 
-**Multi-Agent Off-World Exploration for Sparse Evidence Discovery via Gaussian Belief Mapping and Dual-Domain Coverage**<br>IROS 2026 · Co-first author · [Paper](https://arxiv.org/abs/2603.07650) · [GitHub](https://github.com/RicardoCDUT/Lunar-exploration)
+### Multi-Agent Off-World Exploration for Sparse Evidence Discovery via Gaussian Belief Mapping and Dual-Domain Coverage
 
-**DynamicWAM: Dual-Path Motion Conditioning for World–Action Models in Dynamic Manipulation**<br>AAAI 2027 (accepted) · [Project](https://dynamicwam.github.io/) · [Paper](https://arxiv.org/abs/2608.00793)
+[IROS 2026](https://www.ieee-ras.org/event/2026-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-61738/) · Poster · Co-first author<br>Pittsburgh, USA · Sep 27–Oct 1, 2026
 
-**Adaptive 3D Perception for Small Aerial Targets Under Sparse Sampling via Reinforcement Learning**<br>CVPR 2026 · [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/papers/Yuan_Adaptive_3D_Perception_for_Small_Aerial_Targets_Under_Sparse_Sampling_CVPR_2026_paper.pdf)
+Rover teams search for sparse evidence in simulated lunar terrain. Gaussian-process belief maps represent evidence and terrain risk, while the planner allocates coverage inside and outside the area of interest.
 
-**FLEX: A Benchmark for Indoor UAV Exploration Policies**<br>ICARCV 2026 · [Conference program](https://www.carvs-icarcv.org/program#:~:text=FLEX%3A%20A%20Benchmark%20for%20Indoor%20UAV%20Exploration%20Policies)
+[Paper](https://arxiv.org/abs/2603.07650) · [GitHub](https://github.com/RicardoCDUT/Lunar-exploration)
+
+<p align="center">
+  <a href="https://arxiv.org/html/2603.07650v1/Photo/method.png"><img src="assets/publications/iros-method.png" alt="Rover observations, Gaussian interest and risk maps, and agent intent form an augmented graph for the planning policy" width="90%"></a><br>
+  <sub>Qiao et al., <a href="https://arxiv.org/html/2603.07650v1">Figure 2</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></sub>
+</p>
+
+### DynamicWAM: Dual-Path Motion Conditioning for World–Action Models in Dynamic Manipulation
+
+[AAAI 2027](https://aaai.org/conference/aaai/aaai-27/) · Accepted<br>Montréal, Canada · Feb 16–23, 2027
+
+DynamicWAM combines recent optical flow with kinematic cues to help robots account for object motion during manipulation.
+
+[Project](https://dynamicwam.github.io/) · [Paper](https://arxiv.org/abs/2608.00793)
+
+<details>
+<summary>Method figure</summary>
+<p align="center">
+  <a href="https://dynamicwam.github.io/#method"><img src="https://dynamicwam.github.io/assets/figures/architecture.png" alt="DynamicWAM combines history-flow frames and kinematic descriptors for future video prediction and robot action generation" width="100%"></a><br>
+  <sub>Architecture figure from <a href="https://dynamicwam.github.io/#method">Lou et al., DynamicWAM project page</a>.</sub>
+</p>
+</details>
+
+### Adaptive 3D Perception for Small Aerial Targets Under Sparse Sampling via Reinforcement Learning
+
+[CVPR 2026](https://cvpr.thecvf.com/Conferences/2026) · Poster<br>Denver, USA · Jun 3–7, 2026
+
+The method uses reinforcement learning to adapt LiDAR-based detection and tracking as point density changes across observations of small aerial objects.
+
+[CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/papers/Yuan_Adaptive_3D_Perception_for_Small_Aerial_Targets_Under_Sparse_Sampling_CVPR_2026_paper.pdf)
+
+<details>
+<summary>Method overview</summary>
+<p align="center">
+  <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yuan_Adaptive_3D_Perception_for_Small_Aerial_Targets_Under_Sparse_Sampling_CVPR_2026_paper.pdf#page=4"><img src="assets/publications/cvpr-method-overview.png" alt="Sparse LiDAR frames feed 3D perception and produce object tracks. A reinforcement learning policy uses perception feedback to adjust pipeline parameters." width="100%"></a><br>
+  <sub>Simplified overview based on <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yuan_Adaptive_3D_Perception_for_Small_Aerial_Targets_Under_Sparse_Sampling_CVPR_2026_paper.pdf#page=4">Yuan et al., Figure 3</a>.</sub>
+</p>
+</details>
+
+### FLEX: A Benchmark for Indoor UAV Exploration Policies
+
+[ICARCV 2026](https://www.carvs-icarcv.org/) · Accepted<br>Ha Long, Vietnam · Nov 14–17, 2026
+
+FLEX compares indoor UAV exploration policies on shared maps and execution conditions using coverage times and revisit patterns.
+
+[Conference program](https://www.carvs-icarcv.org/program#:~:text=FLEX%3A%20A%20Benchmark%20for%20Indoor%20UAV%20Exploration%20Policies)
+
+<details>
+<summary>Benchmark figure</summary>
+<p align="center">
+  <a href="https://snakehaihai.github.io/assets/img/publication_preview/flex-benchmark-5x4.png"><img src="https://snakehaihai.github.io/assets/img/publication_preview/flex-benchmark-5x4.png" alt="FLEX shows indoor map sources, exploration policies, shared execution, coverage evaluation and revisit maps" width="86%"></a><br>
+  <sub>Benchmark figure by Zhong et al., from <a href="https://snakehaihai.github.io/assets/img/publication_preview/flex-benchmark-5x4.png">Shenghai Yuan’s publication preview</a>.</sub>
+</p>
+</details>
 
 <a name="projects"></a>
 

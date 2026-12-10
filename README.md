@@ -21,6 +21,14 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/RicardoCDUT/Lunar-exploration"><img src="assets/badges/link-lunar-exploration.svg" alt="Lunar Exploration on GitHub" width="172"></a>
+  &nbsp;
+  <a href="https://dynamicwam.github.io/"><img src="assets/badges/link-dynamicwam.svg" alt="DynamicWAM project page" width="132"></a>
+  &nbsp;
+  <a href="mailto:zhuoran.qiao@u.nus.edu"><img src="assets/badges/link-email.svg" alt="Email Zhuoran Qiao" width="80"></a>
+</p>
+
+<p align="center">
   <a href="#publications"><img src="assets/badges/nav-publications.png" alt="Publications" width="111"></a>
   &nbsp;
   <a href="#projects"><img src="assets/badges/nav-projects.png" alt="Projects" width="82"></a>

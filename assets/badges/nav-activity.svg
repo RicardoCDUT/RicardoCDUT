@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="32" viewBox="0 0 136 32">
+  <rect x="0.5" y="0.5" width="135" height="31" rx="15.5" fill="#e5eefb" stroke="#b2c9ed"/>
+  <path d="M13 19l4-5 4 3 4-5" fill="none" stroke="#24558a" stroke-width="1.6"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="32" y="20.5" font-family="system-ui, sans-serif" font-size="12.5"
+        font-weight="650" fill="#24558a">GitHub Activity</text>
+</svg>

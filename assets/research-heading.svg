@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="39" viewBox="0 0 540 39">
+  <title>Robotics × Multi-Agent Exploration</title>
+  <style>
+    text { fill: #7148ae; }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #c6a5f5; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      text { animation: type-in 1.3s steps(34, end) both; }
+      @keyframes type-in {
+        from { clip-path: inset(0 100% 0 0); }
+        to { clip-path: inset(0 0 0 0); }
+      }
+    }
+  </style>
+  <text x="270" y="27" text-anchor="middle" font-family="ui-monospace, monospace"
+        font-size="25" font-weight="700">Robotics × Multi-Agent Exploration</text>
+</svg>

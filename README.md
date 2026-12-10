@@ -8,6 +8,10 @@
 <h1 align="center">Zhuoran Qiao (Ricardo)</h1>
 
 <p align="center">
+  <img src="assets/research-heading.svg" alt="Robotics × Multi-Agent Exploration" width="430">
+</p>
+
+<p align="center">
   <strong>M.Sc. in Robotics · National University of Singapore</strong><br>
   I work on reinforcement learning for robot planning, multi-agent exploration, and embodied navigation.
 </p>
@@ -16,6 +20,8 @@
   <a href="#publications"><img src="assets/badges/nav-publications.png" alt="Publications" width="111"></a>
   &nbsp;
   <a href="#projects"><img src="assets/badges/nav-projects.png" alt="Projects" width="82"></a>
+  &nbsp;
+  <a href="#activity"><img src="assets/badges/nav-activity.svg" alt="GitHub Activity" width="136"></a>
 </p>
 
 <a name="publications"></a>
@@ -29,6 +35,12 @@
 Rover teams search for sparse evidence in simulated lunar terrain. Gaussian-process belief maps represent evidence and terrain risk, while the planner allocates coverage inside and outside the area of interest.
 
 [Paper](https://arxiv.org/abs/2603.07650) · [GitHub](https://github.com/RicardoCDUT/Lunar-exploration)
+
+<p>
+  <a href="https://github.com/RicardoCDUT/Lunar-exploration/stargazers"><img src="https://img.shields.io/github/stars/RicardoCDUT/Lunar-exploration?style=flat&amp;color=7148ae" alt="Lunar-exploration stars"></a>
+  &nbsp;
+  <a href="https://github.com/RicardoCDUT/Lunar-exploration/commits/main/"><img src="https://img.shields.io/github/last-commit/RicardoCDUT/Lunar-exploration?style=flat&amp;color=167d72" alt="Lunar-exploration last commit"></a>
+</p>
 
 <p align="center">
   <a href="https://arxiv.org/html/2603.07650v1/Photo/method.png"><img src="assets/publications/iros-method.png" alt="Rover observations, Gaussian interest and risk maps, and agent intent form an augmented graph for the planning policy" width="90%"></a><br>
@@ -116,4 +128,25 @@ FLEX compares indoor UAV exploration policies on shared maps and execution condi
   <img src="assets/badges/habitat-sim.png" alt="Habitat-Sim" width="91">
   <img src="assets/badges/pybox2d.png" alt="PyBox2D" width="74">
   <img src="assets/badges/jupyter.png" alt="Jupyter" width="64">
+</p>
+
+<a name="activity"></a>
+
+## GitHub activity
+
+<p align="center">
+  <img src="assets/activity/overview.svg" alt="GitHub account overview with stars, public repositories, commits, pull requests, and issues" width="360">
+  <img src="assets/activity/languages.svg" alt="Primary programming languages grouped by public repository" width="360">
+</p>
+
+<p align="center">
+  <img src="assets/activity/trend.svg" alt="Weekly GitHub contributions over the past year" width="97%">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/activity/calendar.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity/snake-dark.svg">
+    <img src="assets/activity/snake.svg" alt="GitHub contribution calendar with a snake animation" width="97%">
+  </picture>
 </p>

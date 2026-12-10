@@ -13,8 +13,9 @@
 </p>
 
 <p align="center">
-  <a href="#publications">Publications</a> &nbsp;·&nbsp;
-  <a href="#projects">Projects</a>
+  <a href="#publications"><img src="assets/badges/nav-publications.png" alt="Publications" width="111"></a>
+  &nbsp;
+  <a href="#projects"><img src="assets/badges/nav-projects.png" alt="Projects" width="82"></a>
 </p>
 
 <a name="publications"></a>
@@ -23,7 +24,7 @@
 
 ### Multi-Agent Off-World Exploration for Sparse Evidence Discovery via Gaussian Belief Mapping and Dual-Domain Coverage
 
-[IROS 2026](https://www.ieee-ras.org/event/2026-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-61738/) · Poster · Co-first author<br>Pittsburgh, USA · Sep 27–Oct 1, 2026
+<a href="https://www.ieee-ras.org/event/2026-ieee-rsj-international-conference-on-intelligent-robots-and-systems-iros-61738/"><img src="assets/badges/iros-2026.png" alt="IROS 2026" width="80"></a> &nbsp;<img src="assets/badges/co-first-author.png" alt="Co-first author" width="105"> &nbsp;·&nbsp; Poster<br>Pittsburgh, USA · Sep 27–Oct 1, 2026
 
 Rover teams search for sparse evidence in simulated lunar terrain. Gaussian-process belief maps represent evidence and terrain risk, while the planner allocates coverage inside and outside the area of interest.
 
@@ -36,7 +37,7 @@ Rover teams search for sparse evidence in simulated lunar terrain. Gaussian-proc
 
 ### DynamicWAM: Dual-Path Motion Conditioning for World–Action Models in Dynamic Manipulation
 
-[AAAI 2027](https://aaai.org/conference/aaai/aaai-27/) · Accepted<br>Montréal, Canada · Feb 16–23, 2027
+<a href="https://aaai.org/conference/aaai/aaai-27/"><img src="assets/badges/aaai-2027.png" alt="AAAI 2027" width="81"></a> &nbsp;·&nbsp; Accepted<br>Montréal, Canada · Feb 16–23, 2027
 
 DynamicWAM combines recent optical flow with kinematic cues to help robots account for object motion during manipulation.
 
@@ -52,7 +53,7 @@ DynamicWAM combines recent optical flow with kinematic cues to help robots accou
 
 ### Adaptive 3D Perception for Small Aerial Targets Under Sparse Sampling via Reinforcement Learning
 
-[CVPR 2026](https://cvpr.thecvf.com/Conferences/2026) · Poster<br>Denver, USA · Jun 3–7, 2026
+<a href="https://cvpr.thecvf.com/Conferences/2026"><img src="assets/badges/cvpr-2026.png" alt="CVPR 2026" width="83"></a> &nbsp;·&nbsp; Poster<br>Denver, USA · Jun 3–7, 2026
 
 The method uses reinforcement learning to adapt LiDAR-based detection and tracking as point density changes across observations of small aerial objects.
 
@@ -68,7 +69,7 @@ The method uses reinforcement learning to adapt LiDAR-based detection and tracki
 
 ### FLEX: A Benchmark for Indoor UAV Exploration Policies
 
-[ICARCV 2026](https://www.carvs-icarcv.org/) · Accepted<br>Ha Long, Vietnam · Nov 14–17, 2026
+<a href="https://www.carvs-icarcv.org/"><img src="assets/badges/icarcv-2026.png" alt="ICARCV 2026" width="96"></a> &nbsp;·&nbsp; Accepted<br>Ha Long, Vietnam · Nov 14–17, 2026
 
 FLEX compares indoor UAV exploration policies on shared maps and execution conditions using coverage times and revisit patterns.
 
@@ -108,4 +109,11 @@ FLEX compares indoor UAV exploration policies on shared maps and execution condi
 
 ## Toolkit
 
-`Python` `PyTorch` `ROS` `Habitat-Sim` `PyBox2D` `Jupyter`
+<p>
+  <img src="assets/badges/python.png" alt="Python" width="62">
+  <img src="assets/badges/pytorch.png" alt="PyTorch" width="68">
+  <img src="assets/badges/ros.png" alt="ROS" width="45">
+  <img src="assets/badges/habitat-sim.png" alt="Habitat-Sim" width="91">
+  <img src="assets/badges/pybox2d.png" alt="PyBox2D" width="74">
+  <img src="assets/badges/jupyter.png" alt="Jupyter" width="64">
+</p>

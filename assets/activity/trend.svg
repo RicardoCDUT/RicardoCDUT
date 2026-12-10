@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 241" width="780" height="241" role="img" aria-labelledby="title desc">
+<title id="title">Weekly GitHub contributions</title>
+<desc id="desc">32 contributions. Peak week: 18.</desc>
+<style>
+.card { fill: #fbfdff; stroke: #d8e2eb; }
+text { font-family: system-ui, sans-serif; fill: #1e293b; }
+.muted { fill: #526177; }
+.rule { stroke: #d8e2eb; }
+.track { fill: none; stroke: #e7edf4; }
+.teal { --accent: #09796e; }
+.series { fill: none; stroke: #09796e; }
+.area { fill: #79cec2; opacity: 0.23; }
+.series-dot { fill: #09796e; }
+.purple { --accent: #7148ae; }
+.blue { --accent: #346ec5; }
+.orange { --accent: #bd591d; }
+.pink { --accent: #b34f83; }
+.gray { --accent: #697b91; }
+.teal, .purple, .blue, .orange, .pink, .gray { fill: var(--accent); }
+.ring { fill: none; stroke: var(--accent); }
+.level-0 { fill: #e9eff4; }
+.level-1 { fill: #c0e9e3; }
+.level-2 { fill: #7fcdc3; }
+.level-3 { fill: #399c92; }
+.level-4 { fill: #09796e; }
+@media (prefers-color-scheme: dark) {
+  .card { fill: #131b27; stroke: #354152; }
+  text { fill: #e7edf5; }
+  .muted { fill: #aab8cc; }
+  .rule { stroke: #354152; }
+  .track { stroke: #29364a; }
+  .teal { --accent: #7bdfd4; }
+  .series { stroke: #7bdfd4; }
+  .area { fill: #39a7a0; }
+  .series-dot { fill: #7bdfd4; }
+  .purple { --accent: #c6a5f5; }
+  .blue { --accent: #90b9ff; }
+  .orange { --accent: #ffb783; }
+  .pink { --accent: #f4a9cc; }
+  .gray { --accent: #aab8cc; }
+  .level-0 { fill: #263243; }
+  .level-1 { fill: #1e4c4e; }
+  .level-2 { fill: #267072; }
+  .level-3 { fill: #39a7a0; }
+  .level-4 { fill: #7bdfd4; }
+}
+</style>
+<rect class="card" x="0.5" y="0.5" width="779" height="240" rx="13"/>
+<text x="24" y="35" font-size="21" class="teal" text-anchor="start" font-weight="650">Weekly contributions</text>
+<text x="24" y="57" font-size="13" class="muted" text-anchor="start" font-weight="400">32 contributions over the past year</text>
+<path class="rule" d="M60 196.0H748"/>
+<text x="50" y="200.0" font-size="12" class="muted" text-anchor="end" font-weight="400">0</text>
+<path class="rule" d="M60 166.0H748"/>
+<text x="50" y="170.0" font-size="12" class="muted" text-anchor="end" font-weight="400">5</text>
+<path class="rule" d="M60 136.0H748"/>
+<text x="50" y="140.0" font-size="12" class="muted" text-anchor="end" font-weight="400">10</text>
+<path class="rule" d="M60 106.0H748"/>
+<text x="50" y="110.0" font-size="12" class="muted" text-anchor="end" font-weight="400">15</text>
+<path class="rule" d="M60 76.0H748"/>
+<text x="50" y="80.0" font-size="12" class="muted" text-anchor="end" font-weight="400">20</text>
+<polygon class="area" points="60,196 60.0,196.0 73.2,196.0 86.5,196.0 99.7,196.0 112.9,196.0 126.2,196.0 139.4,196.0 152.6,196.0 165.8,196.0 179.1,196.0 192.3,196.0 205.5,196.0 218.8,196.0 232.0,196.0 245.2,196.0 258.5,196.0 271.7,190.0 284.9,88.0 298.2,196.0 311.4,196.0 324.6,196.0 337.8,196.0 351.1,196.0 364.3,196.0 377.5,196.0 390.8,196.0 404.0,196.0 417.2,196.0 430.5,196.0 443.7,196.0 456.9,196.0 470.2,196.0 483.4,190.0 496.6,196.0 509.8,190.0 523.1,196.0 536.3,196.0 549.5,196.0 562.8,196.0 576.0,196.0 589.2,196.0 602.5,196.0 615.7,196.0 628.9,196.0 642.2,196.0 655.4,196.0 668.6,196.0 681.8,196.0 695.1,166.0 708.3,196.0 721.5,196.0 734.8,196.0 748.0,160.0 748,196"/>
+<polyline class="series" points="60.0,196.0 73.2,196.0 86.5,196.0 99.7,196.0 112.9,196.0 126.2,196.0 139.4,196.0 152.6,196.0 165.8,196.0 179.1,196.0 192.3,196.0 205.5,196.0 218.8,196.0 232.0,196.0 245.2,196.0 258.5,196.0 271.7,190.0 284.9,88.0 298.2,196.0 311.4,196.0 324.6,196.0 337.8,196.0 351.1,196.0 364.3,196.0 377.5,196.0 390.8,196.0 404.0,196.0 417.2,196.0 430.5,196.0 443.7,196.0 456.9,196.0 470.2,196.0 483.4,190.0 496.6,196.0 509.8,190.0 523.1,196.0 536.3,196.0 549.5,196.0 562.8,196.0 576.0,196.0 589.2,196.0 602.5,196.0 615.7,196.0 628.9,196.0 642.2,196.0 655.4,196.0 668.6,196.0 681.8,196.0 695.1,166.0 708.3,196.0 721.5,196.0 734.8,196.0 748.0,160.0" stroke-width="2.4" stroke-linejoin="round"/>
+<circle class="series-dot" cx="748.0" cy="160.0" r="3"/>
+<text x="60.0" y="222" font-size="12" class="muted" text-anchor="start" font-weight="400">Dec &#x27;25</text>
+<text x="232.0" y="222" font-size="12" class="muted" text-anchor="middle" font-weight="400">Mar &#x27;26</text>
+<text x="404.0" y="222" font-size="12" class="muted" text-anchor="middle" font-weight="400">Jun &#x27;26</text>
+<text x="576.0" y="222" font-size="12" class="muted" text-anchor="middle" font-weight="400">Sep &#x27;26</text>
+<text x="748.0" y="222" font-size="12" class="muted" text-anchor="end" font-weight="400">Dec &#x27;26</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 218" width="380" height="218" role="img" aria-labelledby="title desc">
+<title id="title">Account overview</title>
+<desc id="desc">Stars earned: 0; Public repositories: 6; Commit contributions: 28; Pull requests opened: 0; Issues opened: 0</desc>
+<style>
+.card { fill: #fbfdff; stroke: #d8e2eb; }
+text { font-family: system-ui, sans-serif; fill: #1e293b; }
+.muted { fill: #526177; }
+.rule { stroke: #d8e2eb; }
+.track { fill: none; stroke: #e7edf4; }
+.teal { --accent: #09796e; }
+.series { fill: none; stroke: #09796e; }
+.area { fill: #79cec2; opacity: 0.23; }
+.series-dot { fill: #09796e; }
+.purple { --accent: #7148ae; }
+.blue { --accent: #346ec5; }
+.orange { --accent: #bd591d; }
+.pink { --accent: #b34f83; }
+.gray { --accent: #697b91; }
+.teal, .purple, .blue, .orange, .pink, .gray { fill: var(--accent); }
+.ring { fill: none; stroke: var(--accent); }
+.level-0 { fill: #e9eff4; }
+.level-1 { fill: #c0e9e3; }
+.level-2 { fill: #7fcdc3; }
+.level-3 { fill: #399c92; }
+.level-4 { fill: #09796e; }
+@media (prefers-color-scheme: dark) {
+  .card { fill: #131b27; stroke: #354152; }
+  text { fill: #e7edf5; }
+  .muted { fill: #aab8cc; }
+  .rule { stroke: #354152; }
+  .track { stroke: #29364a; }
+  .teal { --accent: #7bdfd4; }
+  .series { stroke: #7bdfd4; }
+  .area { fill: #39a7a0; }
+  .series-dot { fill: #7bdfd4; }
+  .purple { --accent: #c6a5f5; }
+  .blue { --accent: #90b9ff; }
+  .orange { --accent: #ffb783; }
+  .pink { --accent: #f4a9cc; }
+  .gray { --accent: #aab8cc; }
+  .level-0 { fill: #263243; }
+  .level-1 { fill: #1e4c4e; }
+  .level-2 { fill: #267072; }
+  .level-3 { fill: #39a7a0; }
+  .level-4 { fill: #7bdfd4; }
+}
+</style>
+<rect class="card" x="0.5" y="0.5" width="379" height="217" rx="13"/>
+<text x="24" y="36" font-size="21" class="teal" text-anchor="start" font-weight="650">Account overview</text>
+<text x="24" y="58" font-size="13" class="muted" text-anchor="start" font-weight="400">Public projects · Last year of activity</text>
+<text x="24" y="91" font-size="14" class="" text-anchor="start" font-weight="400">Stars earned</text>
+<text x="356" y="91" font-size="14" class="" text-anchor="end" font-weight="650">0</text>
+<text x="24" y="117" font-size="14" class="" text-anchor="start" font-weight="400">Public repositories</text>
+<text x="356" y="117" font-size="14" class="" text-anchor="end" font-weight="650">6</text>
+<text x="24" y="143" font-size="14" class="" text-anchor="start" font-weight="400">Commit contributions</text>
+<text x="356" y="143" font-size="14" class="" text-anchor="end" font-weight="650">28</text>
+<text x="24" y="169" font-size="14" class="" text-anchor="start" font-weight="400">Pull requests opened</text>
+<text x="356" y="169" font-size="14" class="" text-anchor="end" font-weight="650">0</text>
+<text x="24" y="195" font-size="14" class="" text-anchor="start" font-weight="400">Issues opened</text>
+<text x="356" y="195" font-size="14" class="" text-anchor="end" font-weight="650">0</text>
+</svg>

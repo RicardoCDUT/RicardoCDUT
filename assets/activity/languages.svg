@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 218" width="380" height="218" role="img" aria-labelledby="title desc">
+<title id="title">Languages by repository</title>
+<desc id="desc">Python: 2, Jupyter Notebook: 1</desc>
+<style>
+.card { fill: #fbfdff; stroke: #d8e2eb; }
+text { font-family: system-ui, sans-serif; fill: #1e293b; }
+.muted { fill: #526177; }
+.rule { stroke: #d8e2eb; }
+.track { fill: none; stroke: #e7edf4; }
+.teal { --accent: #09796e; }
+.series { fill: none; stroke: #09796e; }
+.area { fill: #79cec2; opacity: 0.23; }
+.series-dot { fill: #09796e; }
+.purple { --accent: #7148ae; }
+.blue { --accent: #346ec5; }
+.orange { --accent: #bd591d; }
+.pink { --accent: #b34f83; }
+.gray { --accent: #697b91; }
+.teal, .purple, .blue, .orange, .pink, .gray { fill: var(--accent); }
+.ring { fill: none; stroke: var(--accent); }
+.level-0 { fill: #e9eff4; }
+.level-1 { fill: #c0e9e3; }
+.level-2 { fill: #7fcdc3; }
+.level-3 { fill: #399c92; }
+.level-4 { fill: #09796e; }
+@media (prefers-color-scheme: dark) {
+  .card { fill: #131b27; stroke: #354152; }
+  text { fill: #e7edf5; }
+  .muted { fill: #aab8cc; }
+  .rule { stroke: #354152; }
+  .track { stroke: #29364a; }
+  .teal { --accent: #7bdfd4; }
+  .series { stroke: #7bdfd4; }
+  .area { fill: #39a7a0; }
+  .series-dot { fill: #7bdfd4; }
+  .purple { --accent: #c6a5f5; }
+  .blue { --accent: #90b9ff; }
+  .orange { --accent: #ffb783; }
+  .pink { --accent: #f4a9cc; }
+  .gray { --accent: #aab8cc; }
+  .level-0 { fill: #263243; }
+  .level-1 { fill: #1e4c4e; }
+  .level-2 { fill: #267072; }
+  .level-3 { fill: #39a7a0; }
+  .level-4 { fill: #7bdfd4; }
+}
+</style>
+<rect class="card" x="0.5" y="0.5" width="379" height="217" rx="13"/>
+<text x="24" y="36" font-size="21" class="purple" text-anchor="start" font-weight="650">Languages by repository</text>
+<text x="24" y="58" font-size="13" class="muted" text-anchor="start" font-weight="400">Primary language of each public repository</text>
+<circle class="track" cx="87" cy="140" r="44" stroke-width="14"/>
+<text x="87" y="146" font-size="22" class="" text-anchor="middle" font-weight="650">3</text>
+<circle class="teal ring" cx="87" cy="140" r="44" pathLength="100" transform="rotate(-90 87 140)" stroke-width="14" stroke-dasharray="66.66667 33.33333" stroke-dashoffset="0.00000"/>
+<rect class="teal" x="160" y="80" width="9" height="9" rx="2"/>
+<text x="177" y="89" font-size="13" class="" text-anchor="start" font-weight="400">Python</text>
+<text x="356" y="89" font-size="13" class="muted" text-anchor="end" font-weight="400">2</text>
+<circle class="purple ring" cx="87" cy="140" r="44" pathLength="100" transform="rotate(-90 87 140)" stroke-width="14" stroke-dasharray="33.33333 66.66667" stroke-dashoffset="-66.66667"/>
+<rect class="purple" x="160" y="100" width="9" height="9" rx="2"/>
+<text x="177" y="109" font-size="13" class="" text-anchor="start" font-weight="400">Jupyter Notebook</text>
+<text x="356" y="109" font-size="13" class="muted" text-anchor="end" font-weight="400">1</text>
+</svg>

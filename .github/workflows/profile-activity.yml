@@ -1,0 +1,51 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    - cron: '43 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-activity.yml
+      - .github/scripts/profile_activity.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+
+      - name: Generate stats, languages and contribution history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/profile_activity.py "$GITHUB_REPOSITORY_OWNER"
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/activity/snake.svg?color_snake=%237148ae&color_dots=%23edf2f7,%23ccf0eb,%2397dcd4,%2343b0a9,%23077874
+            assets/activity/snake-dark.svg?palette=github-dark&color_snake=%23d0aaff&color_dots=%23232a36,%231e4c4e,%23267072,%2339a7a0,%237bdfd4
+
+      - name: Publish updated images
+        run: |
+          git add assets/activity
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile activity images'
+          git pull --rebase origin main
+          git push origin HEAD:main

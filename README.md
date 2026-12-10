@@ -1,4 +1,7 @@
-<img src="assets/robotics-banner.webp" alt="A rover navigating a terrain map with topographic contours" width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mahoraga-wheel-banner-still.webp">
+  <img src="assets/mahoraga-wheel-banner.gif" alt="Mahoraga’s wheel rotating above a city skyline" width="100%">
+</picture>
 
 <h1 align="center">Zhuoran Qiao (Ricardo)</h1>
 

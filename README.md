@@ -17,8 +17,7 @@
 </p>
 
 <p align="center">
-  <strong>M.Sc. in Robotics · National University of Singapore</strong><br>
-  I work on reinforcement learning for robot planning, multi-agent exploration, and embodied navigation.
+  <strong>M.Sc. in Robotics · National University of Singapore</strong>
 </p>
 
 <p align="center">
@@ -28,6 +27,21 @@
   &nbsp;
   <a href="#activity"><img src="assets/badges/nav-activity.svg" alt="GitHub Activity" width="136"></a>
 </p>
+
+## About me
+
+I study how reinforcement learning helps robots decide where to go and what to explore when they can only see part of their environment.
+
+```python
+class Ricardo:
+    focus = ["multi-agent exploration", "embodied navigation", "robot planning"]
+    stack = {
+        "learning": ["Python", "PyTorch"],
+        "robotics": ["ROS"],
+        "simulation": ["Habitat-Sim", "PyBox2D"],
+    }
+    research_question = "How can robot teams search with limited observations?"
+```
 
 <a name="publications"></a>
 

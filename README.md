@@ -1,72 +1,53 @@
-<img src="assets/ten-shadows-cover.webp" alt="Ricardo / NTU — 十種影法術 · Ten Shadows, inspired by Megumi Fushiguro" width="100%">
+<img src="assets/robotics-banner.webp" alt="A rover navigating a terrain map with topographic contours" width="100%">
+
+<h1 align="center">Zhuoran Qiao (Ricardo)</h1>
 
 <p align="center">
-  <sub><b>以影为媒，探索未知。</b></sub><br>
-  <a href="#about">档案 / ABOUT</a> &nbsp; · &nbsp;
-  <a href="#summons">式神 / WORK</a> &nbsp; · &nbsp;
-  <a href="#arsenal">术式 / TOOLS</a> &nbsp; · &nbsp;
-  <a href="#unrevealed">未竟 / NEXT</a>
+  <strong>M.Sc. in Robotics · National University of Singapore</strong><br>
+  I work on reinforcement learning for robot planning, multi-agent exploration, and embodied navigation.
 </p>
-
-<img src="assets/shadow-rule.svg" alt="影 · 式" width="100%">
-
-<a name="about"></a>
-
-## About · 影中档案
-
-**Ricardo / NTU**
-
-Exploring **robotics**, **multi-agent systems**, and **reinforcement learning** — from coordinated exploration under a limited field of view to learning locomotion in simulation.
-
-*Observe. Coordinate. Learn. Adapt.*
-
-<a name="summons"></a>
-
-## Summons · 式神录
-
-<a href="https://github.com/RicardoCDUT/Multi-agent-exploration-under-constrained-FOV">
-  <img src="assets/summon-exploration.svg" alt="鵺 · Multi-agent exploration — Python, PyTorch, constrained field of view. Open repository." width="100%">
-</a>
-
-<a href="https://github.com/RicardoCDUT/Dual_Leg_robotic_dog">
-  <img src="assets/summon-locomotion.svg" alt="玉犬 · Two-legged robotic dog — Python, PyBox2D, Q-learning. Open repository." width="100%">
-</a>
-
-<details>
-<summary>展开档案 / More experiments &amp; coursework</summary>
-
-- [ME5413 coursework](https://github.com/RicardoCDUT/ME5413_homework3_code) — course code and notebooks.
-- [All repositories →](https://github.com/RicardoCDUT?tab=repositories)
-
-</details>
-
-<a name="arsenal"></a>
-
-## Arsenal · 术式构成
-
-<img src="assets/arsenal.svg" alt="Python · PyTorch · PyBox2D · Jupyter · Conda" width="100%">
-
-<a name="unrevealed"></a>
-
-## Unrevealed · 未竟之影
-
-Early-stage repositories. Ideas waiting to take form.
-
-| Archive | Direction |
-| :--- | :--- |
-| [**MU-NAV ↗**](https://github.com/RicardoCDUT/MU-NAV) | Multi-agent vision-language navigation |
-| [**Lunar exploration ↗**](https://github.com/RicardoCDUT/Lunar-exploration) | Lunar exploration |
-
-## Adaptation · 轮转
 
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/wheel-static.png">
-    <img src="assets/wheel.gif" alt="魔虚罗法轮循环动画 · Mahoraga wheel" width="320">
-  </picture><br>
-  <sub>Every iteration, a new adaptation.</sub>
+  <a href="#publications">Publications</a> &nbsp;·&nbsp;
+  <a href="#projects">Projects</a>
 </p>
 
-<img src="assets/shadow-rule.svg" alt="影 · 式" width="100%">
+<a name="publications"></a>
 
-<p align="center"><sub>RICARDO / NTU &nbsp; · &nbsp; TEN SHADOWS<br>Personal fan-inspired theme · <a href="https://jujutsukaisen.jp/character/">Jujutsu Kaisen</a></sub></p>
+## Selected publications
+
+**Multi-Agent Off-World Exploration for Sparse Evidence Discovery via Gaussian Belief Mapping and Dual-Domain Coverage**<br>IROS 2026 · Co-first author · [Paper](https://arxiv.org/abs/2603.07650) · [GitHub](https://github.com/RicardoCDUT/Lunar-exploration)
+
+**DynamicWAM: Dual-Path Motion Conditioning for World–Action Models in Dynamic Manipulation**<br>AAAI 2027 (accepted) · [Project](https://dynamicwam.github.io/) · [Paper](https://arxiv.org/abs/2608.00793)
+
+**Adaptive 3D Perception for Small Aerial Targets Under Sparse Sampling via Reinforcement Learning**<br>CVPR 2026 · [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/papers/Yuan_Adaptive_3D_Perception_for_Small_Aerial_Targets_Under_Sparse_Sampling_CVPR_2026_paper.pdf)
+
+**FLEX: A Benchmark for Indoor UAV Exploration Policies**<br>ICARCV 2026 · [Conference program](https://www.carvs-icarcv.org/program#:~:text=FLEX%3A%20A%20Benchmark%20for%20Indoor%20UAV%20Exploration%20Policies)
+
+<a name="projects"></a>
+
+## Selected projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/multi-agent-exploration.webp" width="100%" alt="Concept illustration of robots exploring a maze with limited fields of view">
+      <h3>HALO · Exploration</h3>
+      <p>Hierarchical RL for robot teams with limited fields of view.</p>
+      <p><a href="https://github.com/RicardoCDUT/Multi-agent-exploration-under-constrained-FOV">Code ↗</a> &nbsp;·&nbsp; <a href="https://github.com/RicardoCDUT/Multi-agent-exploration-under-constrained-FOV/blob/main/video.mp4">Demo ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/robot-locomotion.webp" width="100%" alt="Illustration of a two-legged robot traversing rough terrain">
+      <h3>Two-legged robotic dog</h3>
+      <p>Q-learning for walking over uneven terrain in Box2D.</p>
+      <p><a href="https://github.com/RicardoCDUT/Dual_Leg_robotic_dog">Code ↗</a> &nbsp;·&nbsp; <a href="https://github.com/RicardoCDUT/Dual_Leg_robotic_dog/blob/main/Training_middle.mp4">Demo ↗</a></p>
+    </td>
+  </tr>
+</table>
+
+- [**MU-Nav**](https://github.com/RicardoCDUT/MU-NAV) · Multi-agent zero-shot object navigation with shared semantic memory
+- [**ME5413 coursework**](https://github.com/RicardoCDUT/ME5413_homework3_code) · Course code and notebooks
+
+## Toolkit
+
+`Python` `PyTorch` `ROS` `Habitat-Sim` `PyBox2D` `Jupyter`

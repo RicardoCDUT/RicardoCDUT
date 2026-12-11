@@ -1,24 +1,9 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/mahoraga-wheel-banner-still.webp">
-    <img src="assets/mahoraga-wheel-banner.gif" alt="Mahoraga’s wheel rotating above a city skyline" width="72%">
-  </picture>
-</p>
-
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-name-still.svg">
-    <img src="assets/profile-name.svg" alt="Zhuoran Qiao (Ricardo)" width="460">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-still.webp">
+    <img src="assets/profile-hero.webp" alt="Zhuoran Qiao (Ricardo) · Robotics × Multi-Agent Exploration · M.Sc. in Robotics, National University of Singapore" width="100%">
   </picture>
 </h1>
-
-<p align="center">
-  <img src="assets/research-heading.svg" alt="Robotics × Multi-Agent Exploration" width="430">
-</p>
-
-<p align="center">
-  <strong>M.Sc. in Robotics · National University of Singapore</strong>
-</p>
 
 <p align="center">
   <a href="https://github.com/RicardoCDUT/Lunar-exploration"><img src="assets/badges/link-lunar-exploration.svg" alt="Lunar Exploration on GitHub" width="172"></a>

@@ -152,21 +152,32 @@ FLEX compares indoor UAV exploration policies on shared maps and execution condi
     </td>
   </tr>
   <tr>
-    <td colspan="2">
-      <h3>DynamicWAM · Robotic manipulation</h3>
-      <p>Co-authored project. A Franka Research 3 arm tracks and grasps a moving ball on a rotating turntable.</p>
-      <p align="center">
-        <a href="https://dynamicwam.github.io/assets/videos/real/dwam_circular_ball_success.mp4">
-          <picture>
-            <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/dynamicwam-real-grasp-still.webp">
-            <img src="assets/projects/dynamicwam-real-grasp.gif" width="380" alt="Real-world DynamicWAM demo of a Franka arm grasping and lifting a blue ball from a rotating green turntable">
-          </picture>
-        </a>
-      </p>
-      <p><a href="https://dynamicwam.github.io/#real-world">Project demos ↗</a> &nbsp;·&nbsp; <a href="https://dynamicwam.github.io/assets/videos/real/dwam_circular_ball_success.mp4">Full video ↗</a></p>
+    <td width="50%" valign="top">
+      <a href="https://dynamicwam.github.io/assets/videos/real/dwam_circular_ball_success.mp4">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/dynamicwam-real-grasp-still.webp">
+          <img src="assets/projects/dynamicwam-real-grasp.gif" width="100%" alt="Real-world DynamicWAM demo of a Franka arm lifting a blue ball from a rotating turntable">
+        </picture>
+      </a>
+      <h3>DynamicWAM · Turntable grasp</h3>
+      <p>A Franka arm picks up a moving ball from a rotating turntable.</p>
+      <p><a href="https://dynamicwam.github.io/#real-world">Project ↗</a> &nbsp;·&nbsp; <a href="https://dynamicwam.github.io/assets/videos/real/dwam_circular_ball_success.mp4">Demo ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://dynamicwam.github.io/assets/videos/real/dwam_compound_cube_plate_success.mp4">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/dynamicwam-conveyor-grasp-still.webp">
+          <img src="assets/projects/dynamicwam-conveyor-grasp.gif" width="100%" alt="Real-world DynamicWAM demo of a Franka arm lifting a cube from a turntable moving along a conveyor">
+        </picture>
+      </a>
+      <h3>DynamicWAM · Conveyor grasp</h3>
+      <p>A Franka arm lifts a cube from a turntable traveling on a conveyor.</p>
+      <p><a href="https://dynamicwam.github.io/#real-world">Project ↗</a> &nbsp;·&nbsp; <a href="https://dynamicwam.github.io/assets/videos/real/dwam_compound_cube_plate_success.mp4">Demo ↗</a></p>
     </td>
   </tr>
 </table>
+
+<sub>DynamicWAM is a co-authored project. Both clips are from the official real-world demos.</sub>
 
 - [**MU-Nav**](https://github.com/RicardoCDUT/MU-NAV) · Multi-agent zero-shot object navigation with shared semantic memory
 - [**ME5413 coursework**](https://github.com/RicardoCDUT/ME5413_homework3_code) · Course code and notebooks

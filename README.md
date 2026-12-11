@@ -151,6 +151,21 @@ FLEX compares indoor UAV exploration policies on shared maps and execution condi
       <p><a href="https://github.com/RicardoCDUT/Dual_Leg_robotic_dog">Code ↗</a> &nbsp;·&nbsp; <a href="https://github.com/RicardoCDUT/Dual_Leg_robotic_dog/blob/main/Training_middle.mp4">Demo ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2">
+      <h3>DynamicWAM · Robotic manipulation</h3>
+      <p>Co-authored project. A Franka Research 3 arm tracks and grasps a moving ball on a rotating turntable.</p>
+      <p align="center">
+        <a href="https://dynamicwam.github.io/assets/videos/real/dwam_circular_ball_success.mp4">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/projects/dynamicwam-real-grasp-still.webp">
+            <img src="assets/projects/dynamicwam-real-grasp.gif" width="380" alt="Real-world DynamicWAM demo of a Franka arm grasping and lifting a blue ball from a rotating green turntable">
+          </picture>
+        </a>
+      </p>
+      <p><a href="https://dynamicwam.github.io/#real-world">Project demos ↗</a> &nbsp;·&nbsp; <a href="https://dynamicwam.github.io/assets/videos/real/dwam_circular_ball_success.mp4">Full video ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 - [**MU-Nav**](https://github.com/RicardoCDUT/MU-NAV) · Multi-agent zero-shot object navigation with shared semantic memory

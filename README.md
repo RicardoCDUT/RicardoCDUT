@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-still.webp">
-    <img src="assets/profile-hero.webp" alt="Zhuoran Qiao (Ricardo) · Robotics × Multi-Agent Exploration · M.Sc. in Robotics, National University of Singapore" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-hd-still.webp">
+    <img src="assets/profile-hero-hd.webp" alt="Zhuoran Qiao (Ricardo) · Robotics × Multi-Agent Exploration · M.Sc. in Robotics, National University of Singapore" width="100%">
   </picture>
 </h1>
 

@@ -416,4 +416,5 @@ text { font-family: system-ui, sans-serif; fill: #1e293b; }
 <rect x="740" y="54" width="11" height="11" rx="2" class="level-0"/>
 <rect x="740" y="68" width="11" height="11" rx="2" class="level-4"/>
 <rect x="740" y="82" width="11" height="11" rx="2" class="level-4"/>
+<rect x="740" y="96" width="11" height="11" rx="2" class="level-0"/>
 </svg>
